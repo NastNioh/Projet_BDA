@@ -4,7 +4,7 @@ define('DB_HOST', 'localhost');
 define('DB_PORT', '5432');
 define('DB_NAME', 'bank_db');
 define('DB_USER', 'postgres');
-define('DB_PASS', '#01YannicK#');
+define('DB_PASS', 'admin');
 
 function getConnection() {
     $dsn = "pgsql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=" . DB_NAME;
